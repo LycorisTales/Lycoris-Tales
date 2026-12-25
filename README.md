@@ -12,3 +12,9 @@ cargo build --release --locked -p lycoris-app --bin LycorisTales
 ```
 
 Select **Load Game** to open your game ISO.
+
+## AI Usage
+
+AI tools were used during the development of Lycoris Tales for reverse engineering, code generation, debugging, testing, and documentation.
+
+Optional texture upscaling is powered by Real-ESRGAN and runs locally.
